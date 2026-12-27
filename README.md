@@ -34,11 +34,14 @@
 
 
 
-![프로젝트 목표: image-processing-labs](docs/goals/goal.png)
+<p align="center">
+  <img src="Assignment/Assignment_Line_Detection/Lane_center.jpg" width="48%" alt="차로 중앙 주행">
+  <img src="Assignment/Assignment_Line_Detection/Lane_changing.jpg" width="48%" alt="차선 변경">
+</p>
 
-
-
-<sub>AI 생성 개념도</sub>
+<p align="center">
+  <sub>차선 검출 과제에서 사용한 주행 영상의 입력 이미지 두 장</sub>
+</p>
 
 
 
@@ -178,11 +181,14 @@ Extract useful structure from images: gear geometry, colour regions, strip shape
 
 
 
-![Project goal: image-processing-labs](docs/goals/goal.png)
+<p align="center">
+  <img src="Assignment/Assignment_Line_Detection/Lane_center.jpg" width="48%" alt="Lane centre">
+  <img src="Assignment/Assignment_Line_Detection/Lane_changing.jpg" width="48%" alt="Lane change">
+</p>
 
-
-
-<sub>AI-generated concept illustration</sub>
+<p align="center">
+  <sub>Road images used as inputs for the lane detection exercise.</sub>
+</p>
 
 
 
